@@ -1,0 +1,29 @@
+<h1>Guess the Number from 1 to 10</h1>
+<input id="one">
+<button onclick="check()">Check</button>
+<p id="result">You are Right/Wrong</p>
+<p id="score:">Score:10</p>
+
+<script>
+    //selecting input box
+    var guessnumber=document.getElementById("one")
+    var result=document.getElementById("result")
+    var a=Math.floor(Math.random()*10)+1
+    var score=document.getElementById("score:")
+    var mark=10
+    function check(){
+        
+        var enterednumber=guessnumber.value
+    if(a==enterednumber){
+            
+            result.textContent="Right"
+            alert("YOU WON....")
+    }
+    else{
+        mark=mark-1
+        score.textContent="score:"+mark
+        result.textContent="Wrong"
+    }
+}
+
+</script>
